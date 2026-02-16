@@ -1,0 +1,12 @@
+{
+  "name": "learning-node-js",
+  "version": "1.0.0",
+  "description": "this is about learning nodejs",
+  "license": "ISC",
+  "author": "rajuraj",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
